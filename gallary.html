@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('architecture')">Architecture</button>
+    <button onclick="filterImages('animals')">Animals</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery">
+    <div class="gallery-item nature">
+      <img src="https://source.unsplash.com/400x300/?nature,forest" alt="Nature" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item architecture">
+      <img src="https://source.unsplash.com/400x300/?architecture,building" alt="Architecture" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item animals">
+      <img src="https://source.unsplash.com/400x300/?animal,cat" alt="Animal" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item nature">
+      <img src="https://source.unsplash.com/400x300/?nature,mountain" alt="Nature" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item architecture">
+      <img src="https://source.unsplash.com/400x300/?architecture,city" alt="Architecture" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item animals">
+      <img src="https://source.unsplash.com/400x300/?animal,dog" alt="Animal" onclick="openLightbox(this)">
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+    <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+    <a class="next" onclick="changeImage(1)">&#10095;</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
